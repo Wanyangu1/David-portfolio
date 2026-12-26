@@ -1,195 +1,215 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
+    <!-- Character Encoding & Responsive Viewport -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-style-mode" content="1">
 
-    <title>David Irihose || Portfolio Website</title>
-    <!-- Favicon -->
-    <link rel="shortcut icon" type="image/x-icon" href="assets/images/favicon.png">
-    <!-- CSS ============================================ -->
-    <link rel="preload" href="assets/css/vendor/bootstrap.css" as="style" onload="this.rel='stylesheet'">
-    <link rel="preload" href="assets/css/vendor/animation.css" as="style" onload="this.rel='stylesheet'">
-    <link rel="preload" href="assets/css/plugins/fontawesome.css" as="style" onload="this.rel='stylesheet'">
-    <link rel="preload" href="assets/css/plugins/lightbox.css" as="style" onload="this.rel='stylesheet'">
-    <link rel="preload" <!DOCTYPE html>
-<html lang="en">
+    <!-- SEO Metadata -->
+    <title>David Irihose | Portfolio Website</title>
+    <meta name="description" content="Explore David Irihose's professional portfolio, projects, skills, experience and creative work.">
+    <meta name="robots" content="index, follow">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-style-mode" content="1">
+    <!-- Theme Color -->
+    <meta name="theme-color" content="#ffffff">
 
-    <title>David Irihose || Portfolio Website</title>
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="David Irihose | Portfolio Website">
+    <meta property="og:description" content="Explore David Irihose's professional portfolio, projects and creative work.">
+    <meta property="og:image" content="assets/images/portfolio-preview.jpg">
+
     <!-- Favicon -->
-    <link rel="shortcut icon" type="image/x-icon" href="assets/images/favicon.png">
-    <!-- CSS ============================================ -->
-    <link rel="preload" href="assets/css/vendor/bootstrap.css" as="style" onload="this.rel='stylesheet'">
-    <link rel="preload" href="assets/css/vendor/animation.css" as="style" onload="this.rel='stylesheet'">
-    <link rel="preload" href="assets/css/plugins/fontawesome.css" as="style" onload="this.rel='stylesheet'">
-    <link rel="preload" href="assets/css/plugins/lightbox.css" as="style" onload="this.rel='stylesheet'">
-    <link rel="preload" href="assets/css/plugins/box-video.css" as="style" onload="this.rel='stylesheet'">
-    <link rel="preload" href="assets/css/plugins/magnific-popup.css" as="style" onload="this.rel='stylesheet'">
-    <link rel="preload" href="assets/css/plugins/swiper.css" as="style" onload="this.rel='stylesheet'">
-    <link rel="preload" href="assets/css/vendor/spacing.css" as="style" onload="this.rel='stylesheet'">
-    <!-- custom css -->
+    <link rel="icon" type="image/png" href="assets/images/favicon.png">
+
+    <!-- CSS: Vendor Stylesheets -->
+    <link rel="preload" href="assets/css/vendor/bootstrap.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="assets/css/vendor/animation.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="assets/css/vendor/spacing.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+
+    <!-- CSS: Plugin Stylesheets -->
+    <link rel="preload" href="assets/css/plugins/fontawesome.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="assets/css/plugins/lightbox.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="assets/css/plugins/box-video.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="assets/css/plugins/magnific-popup.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <link rel="preload" href="assets/css/plugins/swiper.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+
+    <!-- CSS: Fallback for Disabled JavaScript -->
+    <noscript>
+        <link rel="stylesheet" href="assets/css/vendor/bootstrap.css">
+        <link rel="stylesheet" href="assets/css/vendor/animation.css">
+        <link rel="stylesheet" href="assets/css/vendor/spacing.css">
+        <link rel="stylesheet" href="assets/css/plugins/fontawesome.css">
+        <link rel="stylesheet" href="assets/css/plugins/lightbox.css">
+        <link rel="stylesheet" href="assets/css/plugins/box-video.css">
+        <link rel="stylesheet" href="assets/css/plugins/magnific-popup.css">
+        <link rel="stylesheet" href="assets/css/plugins/swiper.css">
+    </noscript>
+
+    <!-- CSS: Main Custom Stylesheet -->
     <link rel="stylesheet" href="assets/css/style.css">
 
-    <!-- Signature quote marquee styles -->
-    
-<style>
-    .signature-quote-section {
-        position: relative;
-        overflow: hidden;
-        padding: 12px 0 15px;
-        background: #ff014f;
-        border-top: 1px solid rgba(255,255,255,.15);
-        border-bottom: 1px solid rgba(255,255,255,.15);
-        isolation: isolate;
-    }
-
-    .signature-quote-section::before,
-    .signature-quote-section::after {
-        position: absolute;
-        z-index: -1;
-        content: '';
-        width: 180px;
-        height: 120px;
-        border: 1px solid rgba(255,255,255,.2);
-        border-radius: 50%;
-        pointer-events: none;
-    }
-
-    .signature-quote-section::before {
-        top: -175px;
-        left: 8%;
-    }
-
-    .signature-quote-section::after {
-        right: 7%;
-        bottom: -190px;
-        width: 220px;
-        height: 220px;
-    }
-
-    .signature-quote-kicker {
-        display: block;
-        margin: 0 20px 8px;
-        color: rgba(255,255,255,.85);
-        font-size: 9px;
-        font-weight: 700;
-        letter-spacing: .2em;
-        line-height: 1.4;
-        text-align: center;
-        text-transform: uppercase;
-    }
-
-    .signature-quote-marquee {
-        display: flex;
-        width: 100%;
-        overflow: hidden;
-        -webkit-mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
-        mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
-    }
-
-    .signature-quote-track {
-        display: flex;
-        flex: 0 0 auto;
-        align-items: center;
-        width: max-content;
-        animation: signatureQuoteMarquee 28s linear infinite;
-        will-change: transform;
-    }
-
-    .signature-quote-section:hover .signature-quote-track {
-        animation-play-state: paused;
-    }
-
-    .signature-quote-line {
-        display: inline-flex;
-        flex: 0 0 auto;
-        align-items: center;
-        gap: clamp(18px, 3vw, 38px);
-        padding-right: clamp(18px, 3vw, 38px);
-        white-space: nowrap;
-        color: #fff;
-        font-size: clamp(16px, 2.5vw, 30px);
-        font-weight: 800;
-        letter-spacing: -.025em;
-        line-height: 1.2;
-    }
-
-    .signature-quote-line strong {
-        color: #71334F;
-        font-weight: 800;
-    }
-
-    .signature-quote-dot {
-        color: #71334F;
-        font-size: .7em;
-    }
-
-    @keyframes signatureQuoteMarquee {
-        from { transform: translateX(0); }
-        to { transform: translateX(-50%); }
-    }
-
-    /* Small screens */
-    @media (max-width: 575px) {
+    <!-- CSS: Signature Quote Marquee -->
+    <style>
         .signature-quote-section {
-            margin-top: 25px;
-            padding: 10px 0 12px;
+            position: relative;
+            overflow: hidden;
+            padding: 12px 0 15px;
+            background: #ff014f;
+            border-top: 1px solid rgba(255,255,255,.15);
+            border-bottom: 1px solid rgba(255,255,255,.15);
+            isolation: isolate;
+        }
+
+        .signature-quote-section::before,
+        .signature-quote-section::after {
+            position: absolute;
+            z-index: -1;
+            content: '';
+            width: 180px;
+            height: 120px;
+            border: 1px solid rgba(255,255,255,.2);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .signature-quote-section::before {
+            top: -175px;
+            left: 8%;
+        }
+
+        .signature-quote-section::after {
+            right: 7%;
+            bottom: -190px;
+            width: 220px;
+            height: 220px;
         }
 
         .signature-quote-kicker {
-            margin-bottom: 7px;
-            font-size: 8px;
-        }
-
-        .signature-quote-track {
-            animation-duration: 22s;
-        }
-
-        .signature-quote-line {
-            font-size: clamp(15px, 4.5vw, 21px);
-        }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-        .signature-quote-marquee {
-            overflow: visible;
-            -webkit-mask-image: none;
-            mask-image: none;
-        }
-
-        .signature-quote-track {
-            width: 100%;
-            justify-content: center;
-            animation: none;
-        }
-
-        .signature-quote-line {
-            display: none;
-        }
-
-        .signature-quote-line:first-child {
-            display: inline-flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            white-space: normal;
+            display: block;
+            margin: 0 20px 8px;
+            color: rgba(255,255,255,.85);
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: .2em;
+            line-height: 1.4;
             text-align: center;
-            padding: 0 18px;
+            text-transform: uppercase;
         }
 
-        .signature-quote-line:first-child .signature-quote-dot {
-            display: none;
+        .signature-quote-marquee {
+            display: flex;
+            width: 100%;
+            overflow: hidden;
+            -webkit-mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
+            mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
         }
-    }
-</style>
+
+        .signature-quote-track {
+            display: flex;
+            flex: 0 0 auto;
+            align-items: center;
+            width: max-content;
+            animation: signatureQuoteMarquee 28s linear infinite;
+            will-change: transform;
+        }
+
+        .signature-quote-section:hover .signature-quote-track {
+            animation-play-state: paused;
+        }
+
+        .signature-quote-line {
+            display: inline-flex;
+            flex: 0 0 auto;
+            align-items: center;
+            gap: clamp(18px, 3vw, 38px);
+            padding-right: clamp(18px, 3vw, 38px);
+            white-space: nowrap;
+            color: #fff;
+            font-size: clamp(16px, 2.5vw, 30px);
+            font-weight: 800;
+            letter-spacing: -.025em;
+            line-height: 1.2;
+        }
+
+        .signature-quote-line strong {
+            color: #71334F;
+            font-weight: 800;
+        }
+
+        .signature-quote-dot {
+            color: #71334F;
+            font-size: .7em;
+        }
+
+        @keyframes signatureQuoteMarquee {
+            from {
+                transform: translateX(0);
+            }
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+        /* Small Screens */
+        @media (max-width: 575px) {
+            .signature-quote-section {
+                margin-top: 25px;
+                padding: 10px 0 12px;
+            }
+
+            .signature-quote-kicker {
+                margin-bottom: 7px;
+                font-size: 8px;
+            }
+
+            .signature-quote-track {
+                animation-duration: 22s;
+            }
+
+            .signature-quote-line {
+                font-size: clamp(15px, 4.5vw, 21px);
+            }
+        }
+
+        /* Accessibility: Reduced Motion */
+        @media (prefers-reduced-motion: reduce) {
+            .signature-quote-marquee {
+                overflow: visible;
+                -webkit-mask-image: none;
+                mask-image: none;
+            }
+
+            .signature-quote-track {
+                width: 100%;
+                justify-content: center;
+                animation: none;
+            }
+
+            .signature-quote-line {
+                display: none;
+            }
+
+            .signature-quote-line:first-child {
+                display: inline-flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                white-space: normal;
+                text-align: center;
+                padding: 0 18px;
+            }
+
+            .signature-quote-line:first-child .signature-quote-dot {
+                display: none;
+            }
+        }
+    </style>
 
 </head>
+</html>
 
 <body class="home-designer primary-pink">
     <!-- Preloader Start -->
